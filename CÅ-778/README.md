@@ -1,7 +1,8 @@
 # CÅ-778 - FM-stereogenerator med professionella data
 ## En professionell FM-stereogenerator
 ### Med tillstånd av Åke Holm att publicera denna byggsats
-´´´Data om stereo generatorn  
+```
+Data om stereo generatorn  
 Känslighet för 0 dB utstyrning (22.5 kHz sving) vid 1 kHz insignal: 160 mV
 Distorsion vid 0 dB utstyrning 1 kHz: max 0,01 %
                       dito vid 5 kHz: max 0,01 %
@@ -20,3 +21,4 @@ HF-signal: internt avstämbar mellan 88 och 102 MHz, med pot på frontpanelen ka
 Utsignal ca 25 mV i 75 ohm
 Distorsion: max 0,1 %
 Störnivå: - 80 dBA eller bättre
+```
